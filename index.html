@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelius Consulting Group — Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="hero.css" />
+</head>
+<body style="margin:0; background:#000;">
+
+<section class="acg-hero" aria-label="Aurelius Consulting Group introduction">
+  <div class="acg-hero__stage">
+    <canvas class="acg-hero__canvas" aria-hidden="true"></canvas>
+
+    <div class="acg-hero__inner">
+      <div class="acg-hero__figure-space" aria-hidden="true"></div>
+      <div class="acg-hero__content">
+        <div class="acg-hero__panels">
+          <div class="acg-hero__panel is-active" data-phase="1">
+            <p class="acg-hero__kicker">Consulting &amp; Leadership</p>
+            <h2 class="acg-hero__heading">Aurelius Consulting Group</h2>
+            <p class="acg-hero__tagline">Lead with humility. Grow with discipline. Build people before reputation.</p>
+          </div>
+          <div class="acg-hero__panel" data-phase="2" aria-hidden="true">
+            <p class="acg-hero__body">We develop ambitious people into capable leaders. Through honest opportunity and steady, disciplined growth, we help individuals and teams build something that lasts and we measure our success by how many people rise alongside us.</p>
+          </div>
+          <div class="acg-hero__panel" data-phase="3" aria-hidden="true">
+            <p class="acg-hero__tagline acg-hero__tagline--large">Lead with humility. Grow with discipline. Build people before reputation.</p>
+          </div>
+        </div>
+        <a class="acg-hero__cta" href="https://aureliusconsultinggroup.com/what-we-do/">See what we do</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="hero.js"></script>
+</body>
+</html>
